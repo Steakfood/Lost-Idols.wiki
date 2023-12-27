@@ -2,17 +2,24 @@ Here is a list of every idol in the game.
 
 # Moai
 ## Effect
+![Moai](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Moai.gif)
+
 Egggggs
 ## Obtaining
-Moai idols can be found relaxing at beaches
+Moai Idols are found relaxing at beaches
 
 # Bird
+![Bird Idol](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Bird.png)
 ## Effect
 Shoots down phantoms with beams
 ## Obtaining
 Found at floating islands all over the world
+
+![Bird Island](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Bird%20Obtain.png)
 ## Activating
 Drop from a sufficiently high place
+
+![Bird Activating](https://github.com/FoilFields/Lost-Idols/blob/main/Material/Bird%20Activate.gif)
 
 # Promise
 ## Effect
