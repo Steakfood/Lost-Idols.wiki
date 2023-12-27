@@ -18,6 +18,8 @@ Moai Idols are found relaxing at beaches
 
 Shoots down phantoms with beams
 
+![Bird Effect](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Bird%20Effect.gif)
+
 **Obtaining**
 
 Found at floating islands all over the world
@@ -36,9 +38,13 @@ Drop from a sufficiently high place
 
 Attracts fireflies
 
+![Promise Effect](https://github.com/FoilFields/Lost-Idols/blob/main/Material/Promise.gif?raw=true)
+
 **Obtaining**
 
 Found at alchemist huts in swamps
+
+![Promise Obtaining](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Promise%20Obtain.png)
 
 **Activating**
 
@@ -54,9 +60,13 @@ Provides the 'Undying' effect
 
 Crafted with 6 gold blocks, 2 emeralds and a Totem of Undying
 
+![Undying Crafting](https://github.com/FoilFields/Lost-Idols/blob/main/Material/Undying%20Obtain.gif?raw=true)
+
 **Activating**
 
 Give it an emerald
+
+![Undying Activate](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Undying%20Activate.gif)
 
 # Shulker
 
@@ -68,9 +78,13 @@ Behaves like a bubble column but above water
 
 Found on end treasure ships
 
+![Treasure Ship](https://github.com/FoilFields/Lost-Idols/blob/main/Material/Shulker%20Obtain.gif?raw=true)
+
 **Activating**
 
 Activate with Phantom Membrane
+
+![Shulker Activating](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Shulker%20Activate.gif)
 
 # Sphinx
 
@@ -81,6 +95,8 @@ Gives nearby players absorption
 **Obtaining**
 
 Found in small desert pyramids
+
+![Sphinx Obtain](https://raw.githubusercontent.com/FoilFields/Lost-Idols/main/Material/Sphinx%20Obtain.png)
 
 **Activating**
 
