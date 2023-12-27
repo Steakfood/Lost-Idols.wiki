@@ -1,3 +1,15 @@
-Here is a list of every idol in the game, click on one to go to its page!
+Here is a list of every idol in the game.
 
-[Golden Sphinx](https://github.com/FoilFields/Lost-Idols/wiki/Golden-Sphinx)
+Moai
+
+Bird
+
+Promise
+
+Undying
+
+Shulker
+
+Sphinx
+
+Jungle
